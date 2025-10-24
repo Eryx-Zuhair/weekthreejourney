@@ -1,0 +1,55 @@
+.section-2 {
+	float: right;
+	width: 50%;
+	padding: 1px;
+}
+
+.section-2 .kotak-kanan-1 {
+	height: 530px;
+}
+
+.section-2 .kotak-kanan-1 .header-kotak-kanan-1 { 
+	position: relative;
+}
+
+.section-2 .kotak-kanan-1 .header-kotak-kanan-1 img {
+	width: 469px;
+	position: absolute;
+	top: 56px;
+	right: 23px;
+}
+
+.section-2 .kotak-kanan-1 .header-kotak-kanan-1 .circle {
+	width: 450px;
+	height: 450px;
+	border-radius: 9999px;
+	background-color: grey;
+	position: absolute;
+	left: 100px;
+	top: 50px;
+	z-index: -1;
+}
+
+.section-2 .kotak-kanan-2 {
+	margin: 245px 40px 0 89px;
+	width: 450px;
+}
+
+.section-2 .kotak-kanan-2 p {
+	text-align: justify;
+	font: 17px/1.5 arial;
+	width: 450px;
+	padding: 0 0 20px 0;
+}
+
+.section-2 .kotak-kanan-2 img {
+	padding: 0 0 20px 0;
+}
+
+/* Styling copyright */
+.copyright-2 {
+	margin: 20px 40px 0 89px;
+	color: rgba(0, 0, 0, 0.25);
+	font-family: Helvetica, sans-serif;
+	padding: 100px 0 100px 0;
+}

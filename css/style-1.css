@@ -1,0 +1,68 @@
+.section {
+	width: 50%;
+	background-color: #48f3cd;
+	float: left;
+}
+
+/* Styling kotak-1 */
+.section .kotak-1 {
+	margin: 100px 0 0 40px;
+	width: 450px;
+}
+
+.section .kotak-1 .header-kotak-1 h1 {
+	font: 70px/1 Raleway;
+	text-align: right;
+	font-weight: bold;
+}
+
+.section .kotak-1 .header-kotak-1 p {
+	font: 18px/1.5 calibri;
+	text-align: right;
+	margin: 50px 0 170px 0;
+}
+
+.section .kotak-1 .header-kotak-1 { 
+	position: relative;
+	padding: 0 0 1px 0;
+}
+
+.section .kotak-1 .header-kotak-1 img {
+	width: 50px;
+	text-align: right;
+	margin: 0 0 0 0;
+	position: absolute;
+	bottom: 0;
+	right: 0;
+}
+
+/* Styling kotak-2 */
+.section .kotak-2 {
+	margin: 260px 0 0 40px;
+	width: 450px;
+}
+
+.section .kotak-2 .header-kotak-2 h2 {
+	font-family: Raleway, Helvetica, sans-serif;
+	text-align: right;
+	letter-spacing: 3px;
+}
+
+/* Styling copyright */
+.section .copyright {
+	width: 450px;
+	text-align: right;
+	margin: 630vh 0 82px 40px;
+}
+
+.section .copyright i {
+	padding: 0 0 0 20px;
+	font-size: 35px;
+}
+
+.section .copyright h2 {
+	font-family: Raleway, sansserif;
+	letter-spacing: 0;
+	font-size: 30px;
+	padding: 0 0 20px 0;
+}
